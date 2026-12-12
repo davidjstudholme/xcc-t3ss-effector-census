@@ -11,3 +11,5 @@ This directory preserves public assembly accession lists and genome naming recor
 - [Assembly inventory](assemblies.txt)
 
 Preserve versioned accession numbers and original strain labels. A historical inventory is not an independently validated genome collection. The recorded procedure has not been rerun for this documentation.
+
+Assembly levels are not established by the retained accession and naming files. See [assembly limitations](../ASSEMBLY_LIMITATIONS.md).
