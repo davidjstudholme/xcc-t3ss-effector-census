@@ -31,6 +31,10 @@ TBLASTN is a member of the BLAST sequence similarity search family ([Altschul et
 
 Read the [archive audit](ARCHIVE_AUDIT.md), [research roadmap](RESEARCH_ROADMAP.md) and [research handover](RESEARCH_HANDOVER.md). These distinguish retained records from validated biological conclusions.
 
+## Assembly limitations and published context
+
+Draft assemblies can omit or misrepresent repetitive sequences, especially TALE-associated regions. Non-detection is not biological absence. See [assembly limitations and citations](ASSEMBLY_LIMITATIONS.md) and [published scientific context](LITERATURE_CONTEXT.md).
+
 ## Related research
 
 - [Published Serbian Xcc genome resource](https://github.com/davidjstudholme/xanthomonas-campestris-serbia)
