@@ -45,3 +45,7 @@ Draft assemblies can omit or misrepresent repetitive sequences, especially TALE-
 - [Greer et al. Xcc phylogeny](https://github.com/davidjstudholme/greer-et-al-xcc-phylogeny)
 
 These provide broader research context; cohorts and assembly versions should not be assumed to match.
+
+---
+
+[David J. Studholme](https://github.com/davidjstudholme) · [Research catalogue](https://github.com/davidjstudholme/davidjstudholme/blob/main/RESEARCH_CATALOGUE.md)
