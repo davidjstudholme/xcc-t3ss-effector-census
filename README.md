@@ -2,6 +2,10 @@
 
 This repository preserves a historical comparative genomic investigation of type III secretion-associated sequence annotations in *Xanthomonas campestris* pv. *campestris* (Xcc). The original study used TBLASTN, a general sequence similarity method. The archived outputs do not establish effector activity, secretion, expression or host phenotype.
 
+## New to this repository?
+
+Start with the [beginner-friendly user guide](USER_GUIDE.md) for help understanding strain identifiers, historical comparison results, sequence terminology and scientific limitations. No programming experience is required to read the guide.
+
 ## Project at a glance
 
 | Historical resource | Count |
